@@ -69,7 +69,19 @@ export default function Retos({ variant = 'full' }: Props) {
 
                 <div className={styles.footer}>
                   <div>
-                    <span className={styles.precio}>{reto.precio.toFixed(2)}€</span>
+                    {reto.precioAntes && (
+                      <>
+                        <span className={styles.precioAntes}>
+                          {reto.precioAntes.toFixed(2).replace('.', ',')}€
+                        </span>{' '}
+                        <span className={styles.descuento}>
+                          -{Math.round((1 - reto.precio / reto.precioAntes) * 100)}%
+                        </span>{' '}
+                      </>
+                    )}
+                    <span className={styles.precio}>
+                      {reto.precio.toFixed(2).replace('.', ',')}€
+                    </span>
                     <span className={styles.duracion}> · {reto.duracionDias} días</span>
                   </div>
                   {reto.paypalLink ? (

@@ -130,6 +130,24 @@
   flex-wrap: wrap;
 }
 
+.precioAntes {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  text-decoration: line-through;
+}
+
+.descuento {
+  display: inline-block;
+  background: var(--gradient-brand);
+  color: var(--color-on-brand);
+  font-weight: 800;
+  font-size: 15px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  vertical-align: middle;
+}
+
 .precio {
   font-family: var(--font-display);
   font-size: 28px;

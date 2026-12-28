@@ -90,7 +90,8 @@ export const RETOS: Reto[] = [
     slug: 'vuelvo-a-moverme',
     nombre: 'Reto Vuelvo a Moverme',
     duracionDias: 21,
-    precio: 19.99,
+    precio: 9.99,
+    precioAntes: 14.99,
     nivel: 'principiante',
     problema: 'Piernas débiles, falta de equilibrio y miedo a caerte',
     beneficios: [

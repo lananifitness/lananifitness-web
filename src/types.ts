@@ -20,6 +20,7 @@ export interface Reto {
   nombre: string;
   duracionDias: number;
   precio: number;
+  precioAntes?: number;
   nivel: 'principiante' | 'todos los niveles';
   problema: string;
   beneficios: string[];
