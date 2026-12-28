@@ -100,7 +100,7 @@ export const RETOS: Reto[] = [
       'Acompañamiento diario conmigo, paso a paso',
     ],
     destacado: true,
-    paypalLink: 'https://www.paypal.com/ncp/payment/KDUFFVP6REGVL',
+    paypalLink: 'https://www.paypal.com/ncp/payment/MBX9FUEFA2JSC',
     diasIncluidos: VIDEOS_RETO_VUELVO_A_MOVERME,
   },
 ];
