@@ -30,25 +30,23 @@ export default function Tienda() {
         </header>
 
         <div className={styles.grid}>
-          <article className={`reveal ${styles.card} ${styles.guiaCard}`}>
-            <span className={styles.guiaBadge}>Guía gratuita</span>
-            <h3>7 días para volver a moverte sentada</h3>
+          <a
+            href="https://wa.me/34614605283?text=Hola%20Nani%2C%20quiero%20mi%20gu%C3%ADa%20gratuita%20de%207%20d%C3%ADas%20%F0%9F%8C%B8"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`reveal ${styles.card} ${styles.color2}`}
+          >
+            <Sparkles className={styles.iconFondo} />
+            <Sparkles className={styles.icono} size={30} />
+            <h3>Guía gratuita — 7 días para volver a moverte sentada</h3>
             <p>
               Mi guía GRATIS: una rutina suave cada día, en letra grande y a tu ritmo,
               para empezar desde cero en casa. Te la enviamos por WhatsApp.
             </p>
-            <p className={styles.guiaPrecio}>Gratis</p>
-            <div className={styles.guiaBotones}>
-              <a
-                href="https://wa.me/34614605283?text=Hola%20Nani%2C%20quiero%20mi%20gu%C3%ADa%20gratuita%20de%207%20d%C3%ADas%20%F0%9F%8C%B8"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.guiaWhatsapp}
-              >
-                Recíbela por WhatsApp
-              </a>
-            </div>
-          </article>
+            <span className={styles.verMas}>
+              Recíbela por WhatsApp <ExternalLink size={15} />
+            </span>
+          </a>
 
           {CATEGORIAS_TIENDA.map((cat, i) => {
             const Icono = ICONOS[cat.icono];

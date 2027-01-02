@@ -118,28 +118,48 @@ export default function Retos({ variant = 'full' }: Props) {
               </div>
             </article>
           ))}
+          {variant === 'full' && (
+            <article className={`reveal ${styles.card}`}>
+              <div className={styles.cardHeader}>
+                <Flame className={styles.iconFondo} />
+                <span className={styles.badge}>GRATIS</span>
+                <h3>Guía gratuita — 7 días para volver a moverte sentada</h3>
+                <p className={styles.problema}>Para ti si empiezas desde cero en casa</p>
+              </div>
+              <div className={styles.cardBody}>
+                <ul className={styles.beneficios}>
+                  <li>
+                    <CheckCircle2 size={20} />
+                    <span>Una rutina suave sentada cada día, en letra grande</span>
+                  </li>
+                  <li>
+                    <CheckCircle2 size={20} />
+                    <span>A tu ritmo, sin salir de casa</span>
+                  </li>
+                  <li>
+                    <CheckCircle2 size={20} />
+                    <span>Te la enviamos por WhatsApp, sin prisa</span>
+                  </li>
+                </ul>
+                <div className={styles.footer}>
+                  <div>
+                    <span className={styles.precio}>Gratis</span>
+                    <span className={styles.duracion}> · 7 días</span>
+                  </div>
+                  <a
+                    href="https://wa.me/34614605283?text=Hola%20Nani%2C%20quiero%20mi%20gu%C3%ADa%20gratuita%20de%207%20d%C3%ADas%20%F0%9F%8C%B8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${styles.cta} ${styles.ctaWhatsapp}`}
+                  >
+                    Recíbela por WhatsApp
+                  </a>
+                </div>
+              </div>
+            </article>
+          )}
         </div>
 
-        {variant === 'full' && (
-          <aside className={`reveal ${styles.guia}`}>
-            <p className={styles.guiaEyebrow}>Guía gratuita</p>
-            <h2>Tu guía gratuita por WhatsApp</h2>
-            <p className={styles.guiaTexto}>
-              «7 días para volver a moverte sentada»: una rutina suave cada día, en letra
-              grande y a tu ritmo. Es GRATIS y te la enviamos por WhatsApp.
-            </p>
-            <div className={styles.guiaBotones}>
-              <a
-                href="https://wa.me/34614605283?text=Hola%20Nani%2C%20quiero%20mi%20gu%C3%ADa%20gratuita%20de%207%20d%C3%ADas%20%F0%9F%8C%B8"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.guiaWhatsapp}
-              >
-                Recíbela por WhatsApp
-              </a>
-            </div>
-          </aside>
-        )}
 
         {variant === 'preview' && (
           <div className={`reveal ${styles.verMas}`}>
