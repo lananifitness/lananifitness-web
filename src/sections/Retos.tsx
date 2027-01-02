@@ -99,6 +99,22 @@ export default function Retos({ variant = 'full' }: Props) {
                     </Link>
                   )}
                 </div>
+
+                {variant === 'full' && (
+                  <div className={styles.ayuda}>
+                    <a
+                      href="https://wa.me/34614605283?text=Hola%20Nani%2C%20quiero%20empezar%20el%20Reto%20Vuelvo%20a%20Moverme.%20%C2%BFMe%20ayudas%20a%20entrar%3F"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.whatsapp}
+                    >
+                      Quiero empezar, ayúdame 🌸
+                    </a>
+                    <p className={styles.ayudaTexto}>
+                      Escríbenos por WhatsApp y te acompañamos paso a paso, sin prisa.
+                    </p>
+                  </div>
+                )}
               </div>
             </article>
           ))}
