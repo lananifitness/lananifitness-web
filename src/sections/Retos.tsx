@@ -120,9 +120,39 @@ export default function Retos({ variant = 'full' }: Props) {
           ))}
         </div>
 
+        {variant === 'full' && (
+          <aside className={`reveal ${styles.guia}`}>
+            <p className={styles.guiaEyebrow}>Guía gratuita</p>
+            <h2>Descarga tu guía gratuita</h2>
+            <p className={styles.guiaTexto}>
+              «7 días para volver a moverte sentada»: una rutina suave cada día, en letra
+              grande y a tu ritmo. Descárgala aquí o recíbela por WhatsApp, como prefieras.
+            </p>
+            <div className={styles.guiaBotones}>
+              <a href="/guia-7-dias.pdf" download className={styles.guiaDescarga}>
+                Descargar la guía gratis
+              </a>
+              <a
+                href="https://wa.me/34614605283?text=Hola%20Nani%2C%20quiero%20mi%20gu%C3%ADa%20gratuita%20de%207%20d%C3%ADas%20%F0%9F%8C%B8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.guiaWhatsapp}
+              >
+                Recíbela por WhatsApp
+              </a>
+            </div>
+          </aside>
+        )}
+
         {variant === 'preview' && (
           <div className={`reveal ${styles.verMas}`}>
             <Link to="/retos">Ver todos los retos →</Link>
+            <p className={styles.guiaEnlaceHome}>
+              ¿Empiezas desde cero?{' '}
+              <a href="/guia-7-dias.pdf" download>
+                Descarga tu guía gratuita de 7 días
+              </a>
+            </p>
           </div>
         )}
       </div>
