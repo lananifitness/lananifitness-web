@@ -122,9 +122,9 @@ export default function Retos({ variant = 'full' }: Props) {
             <article className={`reveal ${styles.card}`}>
               <div className={styles.cardHeader}>
                 <Flame className={styles.iconFondo} />
-                <span className={styles.badge}>GRATIS</span>
+                <span className={styles.badge}>Guía gratuita</span>
                 <h3>Guía gratuita — 7 días para volver a moverte sentada</h3>
-                <p className={styles.problema}>Para ti si empiezas desde cero en casa</p>
+                <p className={styles.problema}>7 días de rutinas suaves sentada en casa, letra grande y a tu ritmo, para volver a moverte poco a poco. Te la enviamos gratis por WhatsApp.</p>
               </div>
               <div className={styles.cardBody}>
                 <ul className={styles.beneficios}>

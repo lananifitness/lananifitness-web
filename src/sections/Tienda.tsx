@@ -40,8 +40,8 @@ export default function Tienda() {
             <Sparkles className={styles.icono} size={30} />
             <h3>Guía gratuita — 7 días para volver a moverte sentada</h3>
             <p>
-              Mi guía GRATIS: una rutina suave cada día, en letra grande y a tu ritmo,
-              para empezar desde cero en casa. Te la enviamos por WhatsApp.
+              7 días de rutinas suaves sentada en casa, letra grande y a tu ritmo, para
+              volver a moverte poco a poco. Te la enviamos gratis por WhatsApp.
             </p>
             <span className={styles.verMas}>
               Recíbela por WhatsApp <ExternalLink size={15} />
