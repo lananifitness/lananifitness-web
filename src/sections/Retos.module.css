@@ -183,9 +183,9 @@
 
 .whatsapp {
   display: block;
-  background: var(--color-cream);
-  color: var(--color-ink);
-  border: 2px solid var(--color-line);
+  background: #25d366;
+  color: #fff;
+  border: 2px solid #1ebe5d;
   text-decoration: none;
   font-family: var(--font-display);
   font-weight: 700;
