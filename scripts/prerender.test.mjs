@@ -17,7 +17,9 @@ for (const page of pages) {
     for (const [, asset] of html.matchAll(/(?:src|href)="(\/assets\/[^\"]+)"/g)) await access(`dist${asset}`);
     if (page.noindex) assert.ok(html.includes('content="noindex, follow"'));
     for (const [, href] of html.matchAll(/<a[^>]* href="(\/[^"#?]*)"/g)) {
-      await access(`dist${href === '/' ? '' : href.replace(/\/$/, '')}/index.html`);
+      // Los archivos descargables (p. ej. la guía gratuita en PDF) viven tal cual en dist/.
+      if (/\.[a-z0-9]+$/i.test(href)) await access(`dist${href}`);
+      else await access(`dist${href === '/' ? '' : href.replace(/\/$/, '')}/index.html`);
     }
   });
 }
