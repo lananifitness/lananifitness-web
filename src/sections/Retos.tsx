@@ -111,7 +111,7 @@ export default function Retos({ variant = 'full' }: Props) {
                       Quiero empezar, ayúdame 🌸
                     </a>
                     <p className={styles.ayudaTexto}>
-                      Escríbenos por WhatsApp y te acompañamos paso a paso, sin prisa.
+                      Escríbeme por WhatsApp y te acompaño paso a paso, sin prisa.
                     </p>
                   </div>
                 )}
@@ -124,7 +124,7 @@ export default function Retos({ variant = 'full' }: Props) {
                 <Flame className={styles.iconFondo} />
                 <span className={styles.badge}>Guía gratuita</span>
                 <h3>Guía gratuita — 7 días para volver a moverte sentada</h3>
-                <p className={styles.problema}>7 días de rutinas suaves sentada en casa, letra grande y a tu ritmo, para volver a moverte poco a poco. Te la enviamos gratis por WhatsApp.</p>
+                <p className={styles.problema}>Te preparé esta guía de 7 días con mis rutinas suaves sentada en casa, letra grande y a tu ritmo, para que vuelvas a moverte poco a poco conmigo. Te la envío gratis por WhatsApp.</p>
               </div>
               <div className={styles.cardBody}>
                 <ul className={styles.beneficios}>
@@ -138,7 +138,7 @@ export default function Retos({ variant = 'full' }: Props) {
                   </li>
                   <li>
                     <CheckCircle2 size={20} />
-                    <span>Te la enviamos por WhatsApp, sin prisa</span>
+                    <span>Te la envío por WhatsApp, sin prisa</span>
                   </li>
                 </ul>
                 <div className={styles.footer}>
