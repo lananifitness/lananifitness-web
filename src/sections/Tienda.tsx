@@ -34,14 +34,11 @@ export default function Tienda() {
             <span className={styles.guiaBadge}>Guía gratuita</span>
             <h3>7 días para volver a moverte sentada</h3>
             <p>
-              Mi guía gratuita: una rutina suave cada día, en letra grande y a tu ritmo,
-              para empezar desde cero en casa.
+              Mi guía GRATIS: una rutina suave cada día, en letra grande y a tu ritmo,
+              para empezar desde cero en casa. Te la enviamos por WhatsApp.
             </p>
             <p className={styles.guiaPrecio}>Gratis</p>
             <div className={styles.guiaBotones}>
-              <a href="/guia-7-dias.pdf" download className={styles.guiaDescarga}>
-                Descargar la guía gratis
-              </a>
               <a
                 href="https://wa.me/34614605283?text=Hola%20Nani%2C%20quiero%20mi%20gu%C3%ADa%20gratuita%20de%207%20d%C3%ADas%20%F0%9F%8C%B8"
                 target="_blank"
